@@ -8,10 +8,15 @@
 
 ## Isi Proyek:
 **FAQ**: Menampilkan daftar pertanyaan yang bisa dipilih pelanggan menggunakan nomor.
+
 ****Automatic Answers:** Memberikan jawaban otomatis berdasarkan FAQ.
+
 **Ticket System:** Memungkinkan pelanggan mengirim pertanyaan atau keluhan yang membutuhkan bantuan lebih lanjut.
+
 **Database:** Menyimpan pertanyaan pelanggan yang membutuhkan bantuan lebih lanjut.
+
 **Specialist Support:** Meneruskan pertanyaan kepada bagian Sales atau Programmer.
+
 **Discord Bot:** Menjadi tempat pelanggan berinteraksi dengan chatbot.
 
 ## Tujuan:
