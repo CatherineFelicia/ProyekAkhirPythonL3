@@ -24,10 +24,9 @@
 - Membantu pelanggan mendapatkan jawaban dengan cepat dan mempermudah toko dalam menangani pertanyaan pelanggan.
 
 ## Cara Menggunakan Bot:
-1. Buka bot di Discord.
-2. Lihat daftar pertanyaan FAQ.
-3. Ketik nomor pertanyaan yang ingin dijawab.
-4. Jika pertanyaan tidak tersedia, pelanggan dapat membuat tiket.
-5. Bot menyimpan tiket ke database.
-6. Tiket diteruskan kepada spesialis yang sesuai.
+1. Lihat daftar pertanyaan FAQ.
+2. Ketik nomor pertanyaan yang ingin dijawab.
+3. Jika pertanyaan tidak tersedia, pelanggan dapat membuat tiket.
+4. Bot menyimpan tiket ke database.
+5. Tiket diteruskan kepada spesialis yang sesuai.
 
