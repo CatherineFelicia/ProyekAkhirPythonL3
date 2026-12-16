@@ -1,10 +1,11 @@
 # ProyekAkhirPythonL3
 
-## Alat yang akan saya gunakan untuk mengerjakan ide:
-- Python
-- Discord
-- SQLite
-- Visual Studio Code
+## Daftar Perintah:
+- **!help:** Menampilkan daftar perintah bot.
+- **!faq:** Menampilkan daftar pertanyaan FAQ.
+- **!ticket: **Membuat tiket pertanyaan atau keluhan baru.
+- **!myticket:** Melihat tiket yang pernah dibuat.
+- **!status:** Melihat status tiket pelanggan.
 
 ## Isi Proyek:
 **FAQ**: Menampilkan daftar pertanyaan yang bisa dipilih pelanggan menggunakan nomor.
