@@ -3,7 +3,7 @@
 ## Daftar Perintah:
 - **!help:** Menampilkan daftar perintah bot.
 - **!faq:** Menampilkan daftar pertanyaan FAQ.
-- **!ticket: **Membuat tiket pertanyaan atau keluhan baru.
+- **!ticket:** Membuat tiket pertanyaan atau keluhan baru.
 - **!myticket:** Melihat tiket yang pernah dibuat.
 - **!status:** Melihat status tiket pelanggan.
 
