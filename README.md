@@ -9,7 +9,7 @@
 ## Isi Proyek:
 **FAQ**: Menampilkan daftar pertanyaan yang bisa dipilih pelanggan menggunakan nomor.
 
-****Automatic Answers:** Memberikan jawaban otomatis berdasarkan FAQ.
+**Automatic Answers:** Memberikan jawaban otomatis berdasarkan FAQ.
 
 **Ticket System:** Memungkinkan pelanggan mengirim pertanyaan atau keluhan yang membutuhkan bantuan lebih lanjut.
 
